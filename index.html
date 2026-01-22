@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Tienda Iphone | Premium Experience La Plata</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1f6b7a",
+                        "background-light": "#fafafa",
+                        "background-dark": "#0f1113",
+                        "surface-dark": "#1a1e21",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        .glass-nav {
+            background: rgba(15, 17, 19, 0.75);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at center, rgba(31, 107, 122, 0.15) 0%, rgba(15, 17, 19, 0) 70%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .dark-map-overlay {
+            background: linear-gradient(0deg, rgba(15,17,19,1) 0%, rgba(15,17,19,0.4) 50%, rgba(15,17,19,1) 100%);
+        }
+        .glass-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.01) 100%);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+
+<body class="bg-background-dark text-white font-display selection:bg-primary/40 overflow-x-hidden">
+    <a class="fixed bottom-8 right-8 z-50 flex items-center justify-center w-14 h-14 bg-[#25D366] rounded-full shadow-lg hover:scale-110 transition-transform duration-300"
+        href="#">
+        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z">
+            </path>
+        </svg>
+    </a>
+    <div class="relative flex min-h-screen flex-col">
+        <header class="glass-nav fixed top-0 left-0 w-full z-50 h-16 flex items-center">
+            <div class="max-w-[1200px] mx-auto w-full px-6 flex items-center justify-between">
+                <div class="flex items-center gap-10">
+                    <a class="flex items-center gap-2 group" href="#">
+                        <div class="size-6 text-white group-hover:text-primary transition-colors">
+                            <svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M13.8261 17.4264C16.7203 18.1174 20.2244 18.5217 24 18.5217C27.7756 18.5217 31.2797 18.1174 34.1739 17.4264C36.9144 16.7722 39.9967 15.2331 41.3563 14.1648L24.8486 40.6391C24.4571 41.267 23.5429 41.267 23.1514 40.6391L6.64374 14.1648C8.00331 15.2331 11.0856 16.7722 13.8261 17.4264Z">
+                                </path>
+                                <path clip-rule="evenodd"
+                                    d="M39.998 12.236C39.9944 12.2537 39.9875 12.2845 39.9748 12.3294C39.9436 12.4399 39.8949 12.5741 39.8346 12.7175C39.8168 12.7597 39.7989 12.8007 39.7813 12.8398C38.5103 13.7113 35.9788 14.9393 33.7095 15.4811C30.9875 16.131 27.6413 16.5217 24 16.5217C20.3587 16.5217 17.0125 16.131 14.2905 15.4811C12.0012 14.9346 9.44505 13.6897 8.18538 12.8168C8.17384 12.7925 8.16216 12.767 8.15052 12.7408C8.09919 12.6249 8.05721 12.5114 8.02977 12.411C8.00356 12.3152 8.00039 12.2667 8.00004 12.2612C8.00004 12.261 8 12.2607 8.00004 12.2612C8.00004 12.2359 8.0104 11.9233 8.68485 11.3686C9.34546 10.8254 10.4222 10.2469 11.9291 9.72276C14.9242 8.68098 19.1919 8 24 8C28.8081 8 33.0758 8.68098 36.0709 9.72276C37.5778 10.2469 38.6545 10.8254 39.3151 11.3686C39.9006 11.8501 39.9857 12.1489 39.998 12.236ZM4.95178 15.2312L21.4543 41.6973C22.6288 43.5809 25.3712 43.5809 26.5457 41.6973L43.0534 15.223C43.0709 15.1948 43.0878 15.1662 43.104 15.1371L41.3563 14.1648L43.1051 15.135L43.1065 15.1325L43.1101 15.1261L43.1199 15.1082C43.1276 15.094 43.1377 15.0754 43.1497 15.0527C43.1738 15.0075 43.2062 14.9455 43.244 14.8701C43.319 14.7208 43.4196 14.511 43.5217 14.2683C43.6901 13.8679 44 13.0689 44 12.2609C44 10.5573 43.003 9.22254 41.8558 8.2791C40.6947 7.32427 39.1354 6.55361 37.385 5.94477C33.8654 4.72057 29.133 4 24 4C18.867 4 14.1346 4.72057 10.615 5.94478C8.86463 6.55361 7.30529 7.32428 6.14419 8.27911C4.99695 9.22255 3.99999 10.5573 3.99999 12.2609C3.99999 13.1275 4.29264 13.9078 4.49321 14.3607C4.60375 14.6102 4.71348 14.8196 4.79687 14.9689C4.83898 15.0444 4.87547 15.1065 4.9035 15.1529C4.91754 15.1762 4.92954 15.1957 4.93916 15.2111L4.94662 15.223L4.95178 15.2312ZM35.9868 18.996L24 38.22L12.0131 18.996C12.4661 19.1391 12.9179 19.2658 13.3617 19.3718C16.4281 20.1039 20.0901 20.5217 24 20.5217C27.9099 20.5217 31.5719 20.1039 34.6383 19.3718C35.082 19.2658 35.5339 19.1391 35.9868 18.996Z"
+                                    fill-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <span class="text-white text-base font-bold tracking-tight uppercase">Elite La Plata</span>
+                    </a>
+                    <nav class="hidden md:flex items-center gap-6">
+                        <a class="text-sm font-medium text-white/60 hover:text-white transition-colors"
+                            href="#hero">iPhone 17</a>
+                        <a class="text-sm font-medium text-white/60 hover:text-white transition-colors"
+                            href="#comunidad">Comunidad</a>
+                        <a class="text-sm font-medium text-white/60 hover:text-white transition-colors"
+                            href="#locales">Locales</a>
+                        <a class="text-sm font-medium text-white/60 hover:text-white transition-colors"
+                            href="#">Soporte</a>
+                    </nav>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="https://instagram.com/miweblp" target="_blank" class="p-2 text-white/60 hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <button
+                        class="bg-primary text-white text-sm font-bold px-5 py-2 rounded-full hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">
+                        Tienda
+                    </button>
+                </div>
+            </div>
+        </header>
+        <main class="pt-16">
+            <section class="relative min-h-[85vh] flex items-center justify-center overflow-hidden" id="hero">
+                <div class="hero-gradient absolute inset-0 z-0"></div>
+                <div class="max-w-[1200px] w-full px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center z-10 py-20">
+                    <div class="space-y-6">
+                        <div
+                            class="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold tracking-wider uppercase">
+                            Próximamente
+                        </div>
+                        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight tracking-tighter">
+                            iPhone 17 Pro <br />
+                            <span class="text-white/40">&amp; AirPods Max</span>
+                        </h1>
+                        <p class="text-lg text-white/60 max-w-md leading-relaxed">
+                            Redefiniendo el futuro. Titanio aeroespacial. Chip de próxima generación.
+                            La experiencia Apple más avanzada llega a La Plata.
+                        </p>
+                        <div class="flex flex-wrap gap-4 pt-4">
+                            <button
+                                class="bg-primary text-white font-bold h-12 px-8 rounded-lg hover:bg-primary/90 transition-all flex items-center gap-2">
+                                Reserva el tuyo
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </button>
+                            <button
+                                class="bg-white/5 border border-white/10 text-white font-bold h-12 px-8 rounded-lg hover:bg-white/10 transition-all">
+                                Saber más
+                            </button>
+                        </div>
+                    </div>
+                    <div class="relative flex justify-center">
+                        <div class="w-full aspect-square max-w-md bg-center bg-contain bg-no-repeat drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] rounded-2xl"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDx0I7KhZ4ZHGaeZ5eK1fSUcpt2JU5UPQeM1am5ky-qwPBl2F7Cj8j3UVEEfNIOVLpn6eIMsGXNeM11Ckrsko2CScyX1Jc7hm54qGEvjdV2kMmK94-PiVZpgpCC_H-axGJ8PMxuj22qQ3R5x3UvlmB5FRyXMJ6Ex_p5rWmNYO6PPVSwo8xGK9g0VfMXXKqQYmvfF9svXMR986tRUJr7uEAjfCOHpOeBPoBWWoAEjA6R141TAtpcDMogoHuQf60PM8DrDG__VqWg");'>
+                        </div>
+                        <div class="absolute -bottom-10 -right-10 w-48 h-48 rounded-full bg-primary/20 blur-3xl"></div>
+                    </div>
+                </div>
+            </section>
+            <section class="w-full relative py-20 overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-r from-background-dark via-surface-dark to-background-dark">
+                </div>
+                <div class="absolute top-0 right-0 p-8 opacity-5">
+                    <span class="material-symbols-outlined text-[30rem]">table_view</span>
+                </div>
+                <div class="max-w-[1200px] mx-auto px-6 relative z-10">
+                    <div
+                        class="glass-card rounded-[2.5rem] p-12 md:p-20 text-center space-y-8 flex flex-col items-center">
+                        <div class="flex flex-col items-center space-y-4 max-w-2xl">
+                            <h2 class="text-4xl md:text-6xl font-black tracking-tight leading-tight">Lista de Precios La
+                                Plata</h2>
+                            <p class="text-white/60 text-lg md:text-xl">Accedé a nuestro catálogo completo de productos
+                                con stock local y entrega inmediata en la ciudad.</p>
+                        </div>
+                        <button
+                            class="w-full max-w-md bg-primary text-white font-black h-20 rounded-2xl hover:bg-primary/90 hover:scale-[1.02] transition-all flex items-center justify-center gap-4 text-xl shadow-2xl shadow-primary/20">
+                            <span class="material-symbols-outlined text-3xl">table_view</span>
+                            VER CATÁLOGO COMPLETO
+                        </button>
+                        <div
+                            class="flex items-center gap-6 text-white/40 text-sm font-bold uppercase tracking-widest pt-4">
+                            <span class="flex items-center gap-2"><span
+                                    class="material-symbols-outlined text-sm">update</span> Actualizado hoy</span>
+                            <span class="w-1.5 h-1.5 bg-primary rounded-full"></span>
+                            <span class="flex items-center gap-2"><span
+                                    class="material-symbols-outlined text-sm">local_shipping</span> Entrega en el
+                                día</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-24 bg-background-dark">
+                <div class="max-w-[1200px] mx-auto px-6">
+                    <div class="text-center mb-16 space-y-4">
+                        <h2 class="text-3xl font-extrabold tracking-tight">Garantía Oficial Apple</h2>
+                        <p class="text-white/50 max-w-xl mx-auto">Como Reseller Autorizado en La Plata, brindamos la
+                            seguridad y el respaldo que solo Apple puede garantizar.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div
+                            class="group p-8 rounded-2xl bg-surface-dark border border-white/5 hover:border-primary/50 transition-all duration-300">
+                            <span
+                                class="material-symbols-outlined text-4xl text-primary mb-6 block group-hover:scale-110 transition-transform">shield</span>
+                            <h3 class="text-xl font-bold mb-3">12 Meses de Garantía</h3>
+                            <p class="text-white/50 text-sm leading-relaxed">Cobertura oficial en todos tus productos
+                                nuevos contra cualquier defecto de fabricación.</p>
+                        </div>
+                        <div
+                            class="group p-8 rounded-2xl bg-surface-dark border border-white/5 hover:border-primary/50 transition-all duration-300">
+                            <span
+                                class="material-symbols-outlined text-4xl text-primary mb-6 block group-hover:scale-110 transition-transform">construction</span>
+                            <h3 class="text-xl font-bold mb-3">Servicio Certificado</h3>
+                            <p class="text-white/50 text-sm leading-relaxed">Técnicos capacitados directamente por Apple
+                                para diagnosticar y reparar tus equipos en nuestra ciudad.</p>
+                        </div>
+                        <div
+                            class="group p-8 rounded-2xl bg-surface-dark border border-white/5 hover:border-primary/50 transition-all duration-300">
+                            <span
+                                class="material-symbols-outlined text-4xl text-primary mb-6 block group-hover:scale-110 transition-transform">verified</span>
+                            <h3 class="text-xl font-bold mb-3">Piezas Originales</h3>
+                            <p class="text-white/50 text-sm leading-relaxed">Solo utilizamos componentes genuinos para
+                                mantener la integridad de tu dispositivo.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-24 bg-surface-dark/30" id="comunidad">
+                <div class="max-w-[1200px] mx-auto px-6">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                        <div class="space-y-4">
+                            <h2 class="text-4xl font-extrabold tracking-tight">Comunidad Elite</h2>
+                            <p class="text-white/50 max-w-lg leading-relaxed">Unite a cientos de platenses que ya
+                                eligieron la excelencia. Experiencias reales con la mejor tecnología del mundo.</p>
+                        </div>
+                        <div class="flex items-center gap-2 text-primary font-bold">
+                            <span>#EliteLaPlata</span>
+                            <span class="material-symbols-outlined">star</span>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div
+                            class="relative group aspect-[4/5] overflow-hidden rounded-2xl bg-surface-dark border border-white/5">
+                            <img alt="Client Testimonial"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                src="https://helios-i.mashable.com/imagery/articles/02mRTi1am13qacrpOpthFXg/images-3.fill.size_2000x1500.v1758131078.jpg" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+                                <p class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Mateo R.</p>
+                                <p class="text-sm text-white/80 italic">"El iPhone 17 Pro cambió mi forma de trabajar."
+                                </p>
+                            </div>
+                        </div>
+                        <div
+                            class="relative group aspect-[4/5] overflow-hidden rounded-2xl bg-surface-dark border border-white/5">
+                            <img alt="Client Testimonial"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                src="https://s.yimg.com/ny/api/res/1.2/vzfthXj4TldhAs6O2nvl0g--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD04Mjg-/https://s.yimg.com/os/creatr-uploaded-images/2023-09/be674c30-56ee-11ee-b7fc-ab167c852b72" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+                                <p class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Lucas G.</p>
+                                <p class="text-sm text-white/80 italic">"Atención premium en pleno centro de LP."</p>
+                            </div>
+                        </div>
+                        <div
+                            class="relative group aspect-[4/5] overflow-hidden rounded-2xl bg-surface-dark border border-white/5">
+                            <img alt="Client Testimonial"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                src="https://hips.hearstapps.com/hmg-prod/images/airpod-pro-hearing-aids-6712a6cae25eb.jpg?resize=980:*" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+                                <p class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Sofía M.</p>
+                                <p class="text-sm text-white/80 italic">"Mis AirPods Max son mi mejor compra del año."
+                                </p>
+                            </div>
+                        </div>
+                        <div
+                            class="relative group aspect-[4/5] overflow-hidden rounded-2xl bg-surface-dark border border-white/5">
+                            <img alt="Client Testimonial"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                src="https://www.clarin.com/2023/11/13/h08U8CC7Q_2000x1500__1.jpg" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+                                <p class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Elena P.</p>
+                                <p class="text-sm text-white/80 italic">"El Plan Canje fue súper simple y rápido."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-12">
+                <div class="max-w-[1200px] mx-auto px-6">
+                    <div
+                        class="relative overflow-hidden rounded-3xl bg-primary/10 border border-primary/20 p-10 md:p-16 flex flex-col md:flex-row items-center gap-10">
+                        <div class="flex-1 space-y-6">
+                            <h2 class="text-4xl font-extrabold tracking-tight">Plan Canje Elite</h2>
+                            <p class="text-white/70 text-lg leading-relaxed max-w-lg">
+                                Entregá tu iPhone actual como parte de pago y llevate el iPhone 17 Pro con un descuento
+                                significativo. Cotizamos tu equipo de forma inmediata y segura en La Plata.
+                            </p>
+                            <button
+                                class="bg-primary text-white font-bold h-12 px-8 rounded-lg hover:bg-primary/90 transition-all shadow-xl shadow-primary/20">
+                                Cotizar mi equipo
+                            </button>
+                        </div>
+                        <div
+                            class="flex-shrink-0 w-full md:w-1/3 aspect-square bg-surface-dark rounded-2xl border border-white/5 shadow-2xl flex items-center justify-center p-8 relative">
+                            <div class="absolute inset-0 opacity-10"
+                                style="background-image: radial-gradient(#1f6b7a 2px, transparent 2px); background-size: 24px 24px;">
+                            </div>
+                            <span class="material-symbols-outlined text-8xl text-primary">sync_alt</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-24 overflow-hidden" id="locales">
+                <div class="max-w-[1200px] mx-auto px-6">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                        <div class="space-y-8">
+                            <div>
+                                <h2 class="text-4xl font-extrabold tracking-tight mb-4">Nuestros Locales</h2>
+                                <p class="text-white/50 leading-relaxed">Visitanos en el corazón de La Plata. Espacios
+                                    diseñados para que experimentes la tecnología Apple en un ambiente exclusivo.</p>
+                            </div>
+                            <div class="space-y-6">
+                                <div
+                                    class="flex gap-6 p-6 rounded-2xl bg-surface-dark border border-white/5 items-start hover:border-primary/40 transition-colors">
+                                    <span class="material-symbols-outlined text-primary text-3xl">location_on</span>
+                                    <div>
+                                        <h4 class="font-bold text-lg mb-1">Elite Plaza Moreno</h4>
+                                        <p class="text-white/50 text-sm mb-4">Calle 12 e/ 50 y 51, La Plata</p>
+                                        <div class="flex gap-4 text-xs font-bold text-white/40">
+                                            <span class="flex items-center gap-1"><span
+                                                    class="material-symbols-outlined text-sm">schedule</span> Lun - Sáb
+                                                10:00 - 20:00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex gap-6 p-6 rounded-2xl bg-white/5 border border-white/5 items-start opacity-60">
+                                    <span class="material-symbols-outlined text-primary text-3xl">store</span>
+                                    <div>
+                                        <h4 class="font-bold text-lg mb-1">Próximamente: City Bell</h4>
+                                        <p class="text-white/50 text-sm">Calle Cantilo, La Plata</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="relative h-[500px] rounded-3xl overflow-hidden shadow-2xl border border-white/10">
+                            <div class="absolute inset-0 bg-[#121212] overflow-hidden">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d538.8994151630228!2d-57.95483404632947!3d-34.919690692008395!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a2e631e9e84c21%3A0x623309f9251a9d0e!2sTorre1%20Dipregep!5e0!3m2!1ses!2sar!4v1768590621953!5m2!1ses!2sar" width="600" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                <div class="dark-map-overlay absolute inset-0 pointer-events-none"></div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-24">
+                <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div
+                        class="flex flex-col bg-surface-dark rounded-3xl overflow-hidden border border-white/5 shadow-2xl">
+                        <div class="h-64 bg-center bg-cover"
+                            style='background-image: url("https://www.mastercard.com.ar/content/dam/public/mastercardcom/lac/co/home/consumidores/encuentra-tu-tarjeta/tarjetas-de-credito/encontrar-una-tarjeta-colombia-1300x650.jpg");'>
+                        </div>
+                        <div class="p-10 space-y-6">
+                            <div>
+                                <h3 class="text-2xl font-bold mb-2">Financiación a medida</h3>
+                                <p class="text-white/50 leading-relaxed">Hasta 12 cuotas sin interés con bancos
+                                    seleccionados en La Plata. Beneficios exclusivos para clientes locales.</p>
+                            </div>
+                            <div class="flex items-center justify-between pt-4 border-t border-white/5">
+                                <div class="flex -space-x-3">
+                                    <div
+                                        class="w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-sm">credit_card</span></div>
+                                    <div
+                                        class="w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-sm">payments</span></div>
+                                </div>
+                                <button class="text-primary font-bold hover:underline">Ver promociones</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="flex flex-col bg-primary rounded-3xl p-10 md:p-12 justify-between text-white relative overflow-hidden group">
+                        <div
+                            class="absolute top-0 right-0 p-8 opacity-10 group-hover:scale-110 transition-transform duration-500">
+                            <span class="material-symbols-outlined text-[12rem]">info</span>
+                        </div>
+                        <div class="relative z-10 space-y-6">
+                            <h3 class="text-4xl font-black leading-tight">¿Dudas o Consultas?</h3>
+                            <p class="text-white/80 text-lg leading-relaxed">Nuestros asesores expertos están listos
+                                para ayudarte a elegir el equipo ideal para vos.</p>
+                        </div>
+                        <div class="relative z-10 mt-12">
+                            <button
+                                class="w-full bg-white text-primary font-black h-14 rounded-xl hover:bg-white/90 transition-all flex items-center justify-center gap-3">
+                                <span class="material-symbols-outlined">chat</span>
+                                HABLAR CON ASESOR
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="bg-surface-dark border-t border-white/5 pt-20 pb-10">
+            <div class="max-w-[1200px] mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-2">
+                            <div class="size-6 text-primary">
+                                <svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M13.8261 17.4264C16.7203 18.1174 20.2244 18.5217 24 18.5217C27.7756 18.5217 31.2797 18.1174 34.1739 17.4264C36.9144 16.7722 39.9967 15.2331 41.3563 14.1648L24.8486 40.6391C24.4571 41.267 23.5429 41.267 23.1514 40.6391L6.64374 14.1648C8.00331 15.2331 11.0856 16.7722 13.8261 17.4264Z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <span class="text-xl font-bold uppercase tracking-tight">Elite La Plata</span>
+                        </div>
+                        <p class="text-white/40 text-sm leading-relaxed">Premium Reseller Autorizado. Calidad, servicio
+                            y la mejor experiencia Apple en la ciudad de las diagonales.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-6">Productos</h4>
+                        <ul class="space-y-4 text-sm text-white/50">
+                            <li><a class="hover:text-primary" href="#">iPhone 17 Pro</a></li>
+                            <li><a class="hover:text-primary" href="#">MacBook Pro M3</a></li>
+                            <li><a class="hover:text-primary" href="#">iPad Pro</a></li>
+                            <li><a class="hover:text-primary" href="#">Accesorios</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-6">Soporte</h4>
+                        <ul class="space-y-4 text-sm text-white/50">
+                            <li><a class="hover:text-primary" href="#">Servicio Técnico</a></li>
+                            <li><a class="hover:text-primary" href="#">Garantía Oficial</a></li>
+                            <li><a class="hover:text-primary" href="#">Consultas</a></li>
+                            <li><a class="hover:text-primary" href="#">Preguntas Frecuentes</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-6">Contacto</h4>
+                        <ul class="space-y-4 text-sm text-white/50">
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-lg">location_on</span>
+                                Calle 12 e/ 50 y 51, La Plata
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-lg">call</span>
+                                +54 221 456 7890
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-lg">mail</span>
+                                lp@appleelite.com
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-xs text-white/30">© 202 Elite La Plata. Reseller Autorizado. Apple, el logotipo de
+                        Apple, iPhone y iPad son marcas comerciales de Apple Inc.</p>
+                    <div class="flex gap-6">
+                        <a class="text-white/30 hover:text-white transition-colors" href="#"><span
+                                class="material-symbols-outlined text-xl">language</span></a>
+                        <a class="text-white/30 hover:text-white transition-colors" href="#"><span
+                                class="material-symbols-outlined text-xl">share</span></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+
+</html>
